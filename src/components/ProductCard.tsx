@@ -29,8 +29,8 @@ export default function ProductCard({ product }: { product: Product }) {
           <span className="text-xs text-muted-foreground ml-1">({product.reviews})</span>
         </div>
         <div className="flex items-baseline gap-2">
-          <span className="text-lg font-bold text-foreground">${product.price}</span>
-          <span className="text-sm text-muted-foreground line-through">${product.originalPrice}</span>
+          <span className="text-lg font-bold text-foreground">₹{product.price}</span>
+          <span className="text-sm text-muted-foreground line-through">₹{product.originalPrice}</span>
         </div>
         <Button
           size="sm"
